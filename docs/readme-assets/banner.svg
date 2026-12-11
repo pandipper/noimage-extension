@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="NoImage 无图模式 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#131c2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="200" cy="160" r="220" fill="url(#glow)"/>
+  <rect x="0" y="312" width="1200" height="8" fill="url(#accent)"/>
+
+  <!-- Logo mark: replace this group with your own icon -->
+  <g transform="translate(200 160)">
+    <circle r="92" fill="none" stroke="url(#accent)" stroke-width="6" stroke-opacity="0.9"/>
+    <circle r="78" fill="#0a0f1a" fill-opacity="0.65"/>
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAUXSURBVHhe7Z0xb9tWFIUzduyYMWM3xzYCdMxP6JgxgGigP6Fjt4wGDJIaNWbMmNFjf0JQOIHHjBo7ujipXNDHj+QjJVHv3ns+4CxG9CDgfjpXomjnxQshhBBCCCGEEEKIHavV6rqqqlvFbD7yTCexO+RBMZt7nukkJID5SIDgkQDBIwGCRwIEjwQIHgkQPBIgeBYT4Ha1Wv2pLJOqqj4lZpDKMgLgSfFjxfGoquo9z6AnEsAj5gW4f/PmJf9M5GNagL/Pzl7fXVxs787Psx8jnmJWgMfhf724eEAkwTxMCsDDlwTzMSdA3/AlwTxMCTA2fEkwHTMC5A5fEkzDhABThy8J8ilegLnDlwR5FC3A/dnZq32GLwnGKVoA8O38fMMDnRNJkKZ4AYAkeEpd16/X6/XbTl7xv8nFhAAgugSbzean9Xr9oW3b723bPiTypa7r9/y4McwIAKJKgFc8BpwYeiqf67rO/oLMlAAgmgRt275rmuafxKCHssVq4LNSmBMARJEAu33G8H+kaZp7rA0+kzEpAIggQdu2tzzYiVnzmYxZAYBnCfCGLjHQycH7Bz67i2kBgFcJDvDq/5Gmaa757C7mBQAeJeBB7pEvfHYXFwIATxLgzV9ikHOz5fO7uBEAeJHgwAI88PldXAkAPEhwfX39Mw9xbvBxkM/v4k4A4EGCgUu+U/OZz+7iUgBgXQJ8hk8Mc3Kapvmdz+7iVgBgWYJ9rgJ2hj96NdC1AMCyBHj18lCnJOf7APcCAMsS7HFBaPQyMAghALAqAT4RNE3zMTHg3uC+gbHqfySMAMCqBGD33cCWh03BPQO/8mOHCCUAMC7By937gk+71fCYDe4byH3VdwknALAswaEJKQCQBP8RVgAgCYILAKJLEF4AEFkCCbAjqgQSoENECSQAEU0CCZAgkgQSoIcoEkiAASJIIAFG8C6BBEjAv13rWQIJkKBpmr/4d+29SiABiLqu/9h9t76N0AQSoMPNzc0vdCPms1uqvUkgATqg+vkuG14FwJMEEmBHp/o5z1YB8CKBBEhXP+fZKgAeJJAAPdXPSa0CYF2C8AIMVD8nuQqAZQlCC5BR/ZzkKgBWJQgtQE71c/pWAbAoQVgBJlQ/p3cVAGsShBRgRvVzelcBsCRBSAHmVD9naBUAKxKEE2CP6ucMrgJgQYJQAhyg+jmDqwCULkEoAQ5R/ZyxVQBKliCMAAesfs7oKgClShBCgCNUP2d0FYASJQghwDGqn5OzCkBpErgX4IjVz8laBaAkCVwLsED1c7JWAShFAtcCLFH9nNxVAEqQwK0AC1Y/J3sVgFNL4FKAE1Q/J3sVgFNK4FKAU1Q/Z8oqAKeSwJ0AJ6x+zvcpqwCcQgJXAhRQ/U+Cv/DJz3GMpSVwJUAJ1Z/IO36eYywpgRsBCqp+zuRVAJaSwIUApVU/Z84qAEtI4EKAQqufM3kVgGNLYF6AgqufM2sVgGNKYFqA0qufM3cVgGNJYFoAI9XPmbUKwMEkuLz8/7+SMSuAoernzF4FYF8JXDSAtern7LMKwFwJePjApABGq58zexWAqRKkhg/MCWC4+jl7rQKQK0Hf8IE5AcRTxiQYGj6QAA7ok2Bs+EACOIElyBk+kACOeJQgd/hAAjjj7vLyN/7ZEBIgOBIgOMUJcHV1tVmtVm+VZVJV1QeeQU+WEUApNhIgeCRA8EiA4JEAwSMBgkcCBI8ECB4JEDwSIHj2E0AIIYQQQgghhCf+BSfcpzYGEx2QAAAAAElFTkSuQmCC" x="-52" y="-52" width="104" height="104"/>
+  </g>
+
+  <text x="370" y="140" font-family="Inter, -apple-system, Segoe UI, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, Helvetica, Arial, sans-serif" font-size="78" font-weight="800" fill="#e8ecf7" letter-spacing="-2">NoImage <tspan fill="url(#accent)">无图模式</tspan></text>
+  <text x="372" y="190" font-family="Inter, -apple-system, Segoe UI, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, Helvetica, Arial, sans-serif" font-size="24" fill="#8f9ab5">把网页里的图片和图标关掉，只留下文字</text>
+
+  <g font-family="Inter, -apple-system, Segoe UI, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="372" y="222" width="110" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="427" y="243" text-anchor="middle" fill="#c7d2fe">左键开关</text>
+    <rect x="492" y="222" width="110" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="547" y="243" text-anchor="middle" fill="#c7d2fe">右键菜单</text>
+    <rect x="612" y="222" width="110" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="667" y="243" text-anchor="middle" fill="#c7d2fe">按站点解除</text>
+  </g>
+</svg>
