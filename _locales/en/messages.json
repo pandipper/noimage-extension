@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "NoImage",
+    "description": "The name of the application"
+  },
+  "appDesc": {
+    "message": "Block images and icons to save bandwidth and improve focus.",
+    "description": "The description of the application"
+  },
+  "blockImagesTitle": {
+    "message": "Block Images",
+    "description": "Title for the block images toggle"
+  },
+  "blockImagesDesc": {
+    "message": "Photos, media, and all graphics",
+    "description": "Description for the block images toggle"
+  },
+  "blockIconsTitle": {
+    "message": "Block Icons",
+    "description": "Title for the block icons toggle"
+  },
+  "blockIconsDesc": {
+    "message": "UI icons, logos, and decorative SVGs",
+    "description": "Description for the block icons toggle"
+  },
+  "hideContainerTitle": {
+    "message": "Hide Placeholder",
+    "description": "Title for the hide container toggle"
+  },
+  "hideContainerDesc": {
+    "message": "Collapse empty space left by blocked images",
+    "description": "Description for the hide container toggle"
+  },
+  "footerText": {
+    "message": "Save bandwidth & improve focus",
+    "description": "Footer text"
+  },
+  "statusOn": {
+    "message": "ON",
+    "description": "Status badge text for ON"
+  },
+  "modeLabel": {
+    "message": "Mode",
+    "description": "Label for mode selection"
+  },
+  "modeBlock": {
+    "message": "Block Request",
+    "description": "Option to block network requests"
+  },
+  "modeHide": {
+    "message": "Hide Only",
+    "description": "Option to hide elements only"
+  }
+}

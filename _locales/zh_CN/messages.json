@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "无图模式",
+    "description": "The name of the application"
+  },
+  "appDesc": {
+    "message": "拦截图片和图标，节省流量并提高专注度。",
+    "description": "The description of the application"
+  },
+  "blockImagesTitle": {
+    "message": "拦截图片",
+    "description": "Title for the block images toggle"
+  },
+  "blockImagesDesc": {
+    "message": "照片、媒体和所有图形",
+    "description": "Description for the block images toggle"
+  },
+  "blockIconsTitle": {
+    "message": "拦截图标",
+    "description": "Title for the block icons toggle"
+  },
+  "blockIconsDesc": {
+    "message": "界面图标、Logo 和装饰性 SVG",
+    "description": "Description for the block icons toggle"
+  },
+  "hideContainerTitle": {
+    "message": "隐藏占位",
+    "description": "Title for the hide container toggle"
+  },
+  "hideContainerDesc": {
+    "message": "自动折叠被拦截图片留下的空白区域",
+    "description": "Description for the hide container toggle"
+  },
+  "footerText": {
+    "message": "节省流量 & 提升专注",
+    "description": "Footer text"
+  },
+  "statusOn": {
+    "message": "开启",
+    "description": "Status badge text for ON"
+  },
+  "modeLabel": {
+    "message": "模式",
+    "description": "Label for mode selection"
+  },
+  "modeBlock": {
+    "message": "拦截请求",
+    "description": "Option to block network requests"
+  },
+  "modeHide": {
+    "message": "仅隐藏",
+    "description": "Option to hide elements only"
+  }
+}
